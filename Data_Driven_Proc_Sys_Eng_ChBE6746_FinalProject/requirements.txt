@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+pyomo
+jupyter
+# Tested with Python 3.11, Pyomo 6.11, GLPK 5.0 (reproduces the saved base case exactly).
+# The GLPK solver (glpsol) is not a Python package: install it separately,
+# e.g. `conda install -c conda-forge glpk`, `brew install glpk` or `apt install glpk-utils`.
