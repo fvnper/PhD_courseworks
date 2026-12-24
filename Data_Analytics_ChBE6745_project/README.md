@@ -173,7 +173,7 @@ jupyter notebook notebooks/
 `data/processed/improved/`, which `05` and `06` read. The `.gitignore` excludes
 the `data/` folder, so the data cannot be committed by accident.
 
-## Limitations and next steps
+## Possible Future steps
 
 - All scores come from a single chronological split. Rolling-origin
   (walk-forward) cross-validation would give more reliable comparisons.
